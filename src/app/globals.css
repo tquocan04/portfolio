@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  
+  --color-abyss-primary: #001631;
+  --color-abyss-secondary: #001823;
+  --color-abyss-tertiary: #000c14;
+  --color-glow-blue: #6698b2;
+  --color-glow-teal: #9bcde9;
+  --color-glow-cyan: #c1e8ff;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #001631;
+  color: #ffffff;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #000c14;
+}
+::-webkit-scrollbar-thumb {
+  background: #124c64;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #6698b2;
+}
+
+/* Custom animations and styling utilities */
+@keyframes pulseBioluminescent {
+  0%, 100% {
+    box-shadow: 0 0 15px 2px rgba(173, 200, 243, 0.4), 0 0 30px 5px rgba(121, 147, 188, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 30px 10px rgba(173, 200, 243, 0.7), 0 0 50px 15px rgba(121, 147, 188, 0.4);
+  }
+}
+
+.animate-pulse-bio {
+  animation: pulseBioluminescent 4s ease-in-out infinite;
+}
+
+.glow-accent {
+  text-shadow: 0 0 12px rgba(102, 152, 178, 0.6);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.abyss-gradient {
+  background: radial-gradient(circle at 50% 50%, #001e2b 0%, #001823 40%, #000c14 100%);
+}
+
+.deep-gradient {
+  background: linear-gradient(180deg, #001631 0%, #001823 100%);
+}
+
+.surface-gradient {
+  background: linear-gradient(180deg, #d4e3ff 0%, #adc8f3 40%, #0c2b4e 100%);
+}
+
+.bioluminescent-glow {
+  box-shadow: 0 0 20px 2px rgba(173, 200, 243, 0.4), 0 0 40px 10px rgba(121, 147, 188, 0.2);
+  transition: all 0.5s ease;
+}
+
+.bioluminescent-glow:hover {
+  box-shadow: 0 0 30px 5px rgba(173, 200, 243, 0.6), 0 0 60px 15px rgba(121, 147, 188, 0.3);
+}

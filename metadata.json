@@ -1,0 +1,6 @@
+{
+  "name": "Abyssal Studio",
+  "description": "An elegant, interactive deep-sea digital portfolio showcasing modern web architecture with smooth animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
